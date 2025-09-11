@@ -14,6 +14,10 @@
 }
 
 @layer base {
+    body {
+        @apply font-sans;
+    }
+
     h1 {
         @apply text-4xl font-bold tracking-tight sm:text-5xl;
     }
@@ -23,7 +27,7 @@
     }
 
     a:not(.btn) {
-        @apply underline transition hover:opacity-80;
+        @apply underline transition-colors hover:text-primary;
     }
 
     pre {
