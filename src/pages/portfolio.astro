@@ -1,0 +1,33 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const animations = [
+  {
+    title: 'Sword Swing',
+    description: 'A dynamic sword swing for combat games.',
+    thumbnail: '/images/corgi.jpg'
+  },
+  {
+    title: 'Victory Dance',
+    description: 'Celebratory dance animation for winning moments.',
+    thumbnail: '/images/corgi.jpg'
+  }
+];
+---
+
+<Layout title="Roblox Animation Portfolio">
+  <section class="space-y-4">
+    <h1>Roblox Animation Portfolio</h1>
+    <p>Explore some of the animations I have created for Roblox experiences.</p>
+    <div class="grid gap-6 sm:grid-cols-2">
+      {animations.map((anim) => (
+        <div class="p-4 rounded bg-primary-content/5">
+          <img src={anim.thumbnail} alt={anim.title} class="object-cover w-full h-48 rounded" />
+          <h2 class="mt-2">{anim.title}</h2>
+          <p class="text-sm">{anim.description}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+</Layout>
+
